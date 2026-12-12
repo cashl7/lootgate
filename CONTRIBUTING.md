@@ -35,3 +35,13 @@ Share your `rules.json` plus the packs it validates/rejects, and the
 verdicts you expect. Rule proposals that only retune numbers for a
 specific game belong in your project; proposals that change semantics
 belong here with discussion.
+
+## Licence of contributions
+
+No open-source licence has been selected for this project yet, and no
+rights to reuse this code are granted until one is published (see the
+Status section of the README). By opening a pull request you agree that
+your contribution may be distributed under the licence the maintainer
+ultimately selects for the project, and that you have the right to
+contribute it. If that is not acceptable, please discuss before
+submitting code.

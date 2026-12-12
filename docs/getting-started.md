@@ -5,8 +5,8 @@
 Requires Python 3.10 or newer. No third-party dependencies.
 
 ```bash
-pip install lootgate          # (when published; from a checkout:)
-pip install -e .              # editable install from a clone
+pip install .                 # from this checkout (recommended while pre-release)
+pip install -e .              # editable/development install
 ```
 
 ## Your first check (60 seconds)

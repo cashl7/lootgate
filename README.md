@@ -38,7 +38,7 @@ engine-agnostic JSON, explanations a designer can act on.
 ## Quickstart
 
 ```bash
-pip install lootgate
+pip install .   # from this checkout (not yet published to PyPI)
 lootgate validate examples/vr-abilities.json    # exit 1: one ability is broken on purpose
 lootgate validate examples/roguelike-items.json
 lootgate validate examples/quests-enemies.json
@@ -59,7 +59,7 @@ Copy it, edit numbers, pass `--rules yours.json`. See
 ## CI in ten seconds
 
 ```yaml
-- run: pip install lootgate
+- run: pip install .
 - run: lootgate validate content/pack.json
 ```
 

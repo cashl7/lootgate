@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install lootgate
+      - run: pip install .   # this checkout (package not yet on PyPI)
       - run: lootgate validate content/pack.json --rules rules/default.json
 ```
 
@@ -29,7 +29,7 @@ Pin the tool version (`pip install lootgate==0.1.0`) once published.
 validate-content:
   image: python:3.12-slim
   script:
-    - pip install lootgate
+    - pip install .   # this checkout (package not yet on PyPI)
     - lootgate validate content/pack.json --format json > report.json
   artifacts:
     reports:
