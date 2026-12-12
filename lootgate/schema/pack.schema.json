@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LootGate content pack",
+  "description": "A pack is one item, a list of items, or an object with an items array. Extra fields are preserved and ignored by the validator.",
+  "anyOf": [
+    {"$ref": "#/$defs/item"},
+    {"type": "array", "items": {"$ref": "#/$defs/item"}},
+    {"type": "object", "required": ["items"],
+     "properties": {"items": {"type": "array", "items": {"$ref": "#/$defs/item"}}}}
+  ],
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": ["id", "kind"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "kind": {"type": "string", "enum": ["ability", "item", "enemy", "quest"]},
+        "name": {"type": "string"},
+        "rarity": {"type": "string", "default": "common"},
+        "level": {"type": "integer", "minimum": 0},
+        "stats": {"type": "object",
+                  "additionalProperties": {"type": "number"}},
+        "requires": {"type": "array", "items": {"type": "string"}},
+        "rewards": {"type": "array", "items": {"type": "string"}},
+        "effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "sealed": {"type": "boolean", "default": false},
+        "unlock_conditions": {"type": "object"},
+        "mana_cost": {"type": "number", "minimum": 0},
+        "cooldown_s": {"type": "number", "minimum": 0},
+        "counterplay": {"type": "string"},
+        "drawbacks": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "effect": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {"type": "string"},
+        "element": {"type": "string", "default": "physical"},
+        "target": {"type": "string", "default": "target"},
+        "damage": {"type": "number"},
+        "magnitude": {"type": "number"},
+        "duration_s": {"type": "number"}
+      }
+    }
+  }
+}

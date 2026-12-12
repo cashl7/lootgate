@@ -1,0 +1,13 @@
+{
+  "items": [
+    {"id": "rusty-sword", "kind": "item", "name": "Rusty Sword", "rarity": "common",
+     "stats": {"damage": 6, "durability": 20}},
+    {"id": "knight-blade", "kind": "item", "name": "Knight's Blade", "rarity": "rare",
+     "stats": {"damage": 28, "durability": 60}},
+    {"id": "void-reaver", "kind": "item", "name": "Void Reaver", "rarity": "legendary",
+     "stats": {"damage": 55, "defense": 38, "durability": 480}},
+    {"id": "mystery-orb", "kind": "item", "name": "Mystery Orb", "rarity": "epic"},
+    {"id": "healing-potion", "kind": "item", "name": "Healing Potion", "rarity": "common",
+     "stats": {"durability": 1}}
+  ]
+}

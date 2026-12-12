@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LootGate rule pack",
+  "description": "Balance constants for the validator. rules_version is semver; major > 1 is refused by the validator.",
+  "type": "object",
+  "properties": {
+    "rules_version": {"type": "string", "pattern": "^\\d+\\.\\d+(\\.\\d+)?$"},
+    "rarity_envelopes": {"type": "object", "additionalProperties": {"type": "number"}},
+    "winrate_caps": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}},
+    "sealed_discount": {"type": "number", "minimum": 0, "maximum": 1},
+    "min_seal_difficulty": {"type": "number", "minimum": 0},
+    "unlock_difficulty": {"type": "object", "additionalProperties": {"type": "number"}},
+    "high_power_threshold": {"type": "number"},
+    "high_power_min_cooldown_s": {"type": "number", "minimum": 0},
+    "power_coefficients": {"type": "object", "additionalProperties": {"type": "number"}},
+    "incompatible_pairs": {"type": "array", "items": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 2}},
+    "elements": {"type": "array", "items": {"type": "string"}},
+    "stat_ranges": {"type": "object"},
+    "stat_sum_caps": {"type": "object"},
+    "enemy_bands": {"type": "object"},
+    "required_fields": {"type": "object"},
+    "duel_baselines": {"type": "object"}
+  }
+}

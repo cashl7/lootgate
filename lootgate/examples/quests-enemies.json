@@ -1,0 +1,26 @@
+{
+  "items": [
+    {"id": "rusty-sword", "kind": "item", "name": "Rusty Sword", "rarity": "common",
+     "stats": {"damage": 6, "durability": 20}},
+    {"id": "knight-blade", "kind": "item", "name": "Knight's Blade", "rarity": "rare",
+     "stats": {"damage": 28, "durability": 60}},
+    {"id": "void-reaver", "kind": "item", "name": "Void Reaver", "rarity": "legendary",
+     "stats": {"damage": 55, "defense": 30, "durability": 120}},
+    {"id": "rat", "kind": "enemy", "name": "Cellar Rat", "rarity": "minion",
+     "stats": {"attack": 4, "defense": 1, "hp": 12}},
+    {"id": "ogre", "kind": "enemy", "name": "Cave Ogre", "rarity": "brute",
+     "stats": {"attack": 90, "defense": 60, "hp": 900}},
+    {"id": "ancient-dragon", "kind": "enemy", "name": "Ancient Dragon", "rarity": "boss",
+     "stats": {"attack": 400, "defense": 380, "hp": 9000}},
+    {"id": "q_intro", "kind": "quest", "name": "Clear the Cellar", "level": 1,
+     "rewards": ["rusty-sword"]},
+    {"id": "q_ogre", "kind": "quest", "name": "Ogre Trouble", "level": 3,
+     "requires": ["q_intro"], "rewards": ["knight-blade"]},
+    {"id": "q_cycle_a", "kind": "quest", "name": "Loop A", "level": 5,
+     "requires": ["q_cycle_b"], "rewards": ["void-reaver"]},
+    {"id": "q_cycle_b", "kind": "quest", "name": "Loop B", "level": 6,
+     "requires": ["q_cycle_a"], "rewards": ["void-reaver"]},
+    {"id": "q_selfish", "kind": "quest", "name": "The Shortcut", "level": 2,
+     "requires": ["knight-blade"], "rewards": ["knight-blade"]}
+  ]
+}

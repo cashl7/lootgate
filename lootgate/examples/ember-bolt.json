@@ -1,0 +1,12 @@
+{
+  "id": "ember-bolt",
+  "kind": "ability",
+  "name": "Ember Bolt",
+  "rarity": "uncommon",
+  "mana_cost": 12,
+  "cooldown_s": 8,
+  "effects": [
+    {"type": "projectile", "element": "fire", "target": "target"},
+    {"type": "damage", "element": "fire", "damage": 10}
+  ]
+}

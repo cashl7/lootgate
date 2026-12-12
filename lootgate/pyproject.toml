@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lootgate"
+version = "0.1.0"
+description = "Stop broken generated RPG content reaching your game: design-time validator for abilities, items, enemies and quests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "TBD (not yet chosen)" }
+keywords = ["gamedev", "procedural-generation", "rpg", "roguelike", "balance", "validation", "cli", "game-content"]
+dependencies = []
+
+[project.scripts]
+lootgate = "lootgate.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lootgate"]
+
+[tool.hatch.build.targets.sdist]
+packages = ["src/lootgate", "rules", "examples"]

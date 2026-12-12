@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 286" role="img" aria-label="LootGate terminal demonstration" font-family="ui-monospace, Menlo, Consolas, monospace">
+<rect width="744" height="286" rx="10" fill="#0F172A"/>
+<circle cx="18" cy="16" r="5" fill="#F87171"/><circle cx="36" cy="16" r="5" fill="#FBBF24"/><circle cx="54" cy="16" r="5" fill="#4ADE80"/>
+<text x="16" y="44" fill="#FBBF24" font-size="13" xml:space="preserve">$ lootgate validate examples/vr-abilities.json</text>
+<text x="16" y="63" fill="#4ADE80" font-size="13" xml:space="preserve">[PASS] ability:umbral-awakening  power=4.5  duel winrate=0.73 (147/200)</text>
+<text x="16" y="82" fill="#F87171" font-size="13" xml:space="preserve">[FAIL] ability:starforge-lock  power=350.0  duel winrate=1.00 (200/200)</text>
+<text x="16" y="101" fill="#F87171" font-size="13" xml:space="preserve">    ✗ counted power 350.0 exceeds legendary envelope 48 (sealed discount applied)</text>
+<text x="16" y="120" fill="#F87171" font-size="13" xml:space="preserve">    ✗ duel winrate 1.00 exceeds legendary band cap 0.80</text>
+<text x="16" y="139" fill="#F87171" font-size="13" xml:space="preserve">    ✗ sealed raw power 500.0 exceeds what sealing can legitimise for legendary (cap 68.6)</text>
+<text x="16" y="158" fill="#E2E8F0" font-size="13" xml:space="preserve">    ! high-power ability has no declared drawbacks</text>
+<text x="16" y="177" fill="#4ADE80" font-size="13" xml:space="preserve">[PASS] ability:ember-bolt  power=3.0  duel winrate=0.61 (122/200)</text>
+<text x="16" y="196" fill="#E2E8F0" font-size="13" xml:space="preserve">INVALID  2/3 items pass</text>
+<text x="16" y="215" fill="#E2E8F0" font-size="13" xml:space="preserve"></text>
+<text x="16" y="234" fill="#FBBF24" font-size="13" xml:space="preserve">$ lootgate duel examples/ember-bolt.json</text>
+<text x="16" y="253" fill="#4ADE80" font-size="13" xml:space="preserve">[PASS] ember-bolt (uncommon) winrate 0.61 vs cap 0.62 (122/200 trials, atk 9.25 dps vs def 8.0 dps)</text>
+</svg>

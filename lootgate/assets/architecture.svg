@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" role="img" aria-label="LootGate architecture diagram" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <title>LootGate architecture</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+  <rect x="8" y="70" width="150" height="64" rx="8" fill="#334155"/>
+  <text x="83" y="97" fill="#F8FAFC" font-size="15" text-anchor="middle">content pack</text>
+  <text x="83" y="118" fill="#CBD5E1" font-size="12" text-anchor="middle">JSON in</text>
+
+  <rect x="248" y="70" width="170" height="64" rx="8" fill="#1E293B"/>
+  <text x="333" y="97" fill="#F8FAFC" font-size="15" text-anchor="middle">validator</text>
+  <text x="333" y="118" fill="#CBD5E1" font-size="12" text-anchor="middle">deterministic · offline</text>
+
+  <rect x="508" y="70" width="170" height="64" rx="8" fill="#334155"/>
+  <text x="593" y="97" fill="#F8FAFC" font-size="15" text-anchor="middle">report</text>
+  <text x="593" y="118" fill="#CBD5E1" font-size="12" text-anchor="middle">text / JSON · exit code</text>
+
+  <rect x="248" y="8" width="170" height="44" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="333" y="35" fill="#92400E" font-size="14" text-anchor="middle">rule pack (JSON)</text>
+
+  <line x1="158" y1="102" x2="244" y2="102" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="418" y1="102" x2="504" y2="102" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="333" y1="52" x2="333" y2="66" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <text x="593" y="168" fill="#475569" font-size="12" text-anchor="middle">CI gate or engine import step</text>
+  <text x="333" y="168" fill="#475569" font-size="12" text-anchor="middle">abilities · items · enemies · quests</text>
+  <text x="83" y="168" fill="#475569" font-size="12" text-anchor="middle">generated or hand-authored</text>
+</svg>

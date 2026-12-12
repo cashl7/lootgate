@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "umbral-awakening",
+      "kind": "ability",
+      "name": "Umbral Awakening",
+      "rarity": "legendary",
+      "sealed": true,
+      "unlock_conditions": {"discover_ritual": "Rite of the Long Night", "defeat_guardian": "Warden of Dawn"},
+      "mana_cost": 30,
+      "cooldown_s": 14,
+      "counterplay": "Interrupting the awakening chant breaks the seal charge",
+      "drawbacks": ["drains wielder mana while awakened"],
+      "effects": [
+        {"type": "damage", "element": "shadow", "damage": 18},
+        {"type": "seal"},
+        {"type": "damage", "element": "shadow", "damage": 26},
+        {"type": "drain", "element": "shadow", "magnitude": 16}
+      ]
+    },
+    {
+      "id": "starforge-lock",
+      "kind": "ability",
+      "name": "Starforge Lock",
+      "rarity": "legendary",
+      "sealed": true,
+      "unlock_conditions": {"discover_ritual": "Rite of the First Star"},
+      "mana_cost": 999,
+      "cooldown_s": 60,
+      "counterplay": "none needed, it is rejected",
+      "effects": [
+        {"type": "damage", "element": "void", "damage": 5000},
+        {"type": "seal"}
+      ]
+    },
+    {
+      "id": "ember-bolt",
+      "kind": "ability",
+      "name": "Ember Bolt",
+      "rarity": "uncommon",
+      "mana_cost": 12,
+      "cooldown_s": 8,
+      "effects": [
+        {"type": "projectile", "element": "fire", "target": "target"},
+        {"type": "damage", "element": "fire", "damage": 10}
+      ]
+    }
+  ]
+}

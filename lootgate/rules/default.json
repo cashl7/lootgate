@@ -1,0 +1,32 @@
+{
+  "rules_version": "1.0",
+  "rarity_envelopes": {"common": 10, "uncommon": 16, "rare": 24, "epic": 34, "legendary": 48},
+  "winrate_caps": {"common": 0.58, "uncommon": 0.62, "rare": 0.68, "epic": 0.74, "legendary": 0.80},
+  "sealed_discount": 0.7,
+  "min_seal_difficulty": 5.0,
+  "unlock_difficulty": {"discover_ritual": 8, "defeat_guardian": 10, "required_material": 6, "reach_skill": 5, "defeat_enemy": 4},
+  "high_power_threshold": 24.0,
+  "high_power_min_cooldown_s": 5.0,
+  "power_coefficients": {"damage": 0.1, "shield": 0.0667, "drain": 0.125, "bind": 0.1667, "stun": 0.25, "reflect": 0.0833, "summon": 4.0, "transform": 4.0, "projectile": 2.0, "teleport": 3.0, "chain": 3.0, "area": 2.5, "trigger": 1.0, "seal": 0.0},
+  "incompatible_pairs": [["bind", "teleport"], ["shield", "reflect"], ["summon", "transform"]],
+  "elements": ["physical", "fire", "ice", "shadow", "lightning", "gravity", "water", "earth", "light", "void"],
+  "stat_ranges": {
+    "item": {"damage": [0, 60], "defense": [0, 40], "durability": [1, 500]},
+    "enemy": {"attack": [0, 200], "defense": [0, 120], "hp": [1, 5000]}
+  },
+  "stat_sum_caps": {
+    "item": {"common": 40, "uncommon": 70, "rare": 110, "epic": 160, "legendary": 230}
+  },
+  "enemy_bands": {
+    "minion": [0, 80],
+    "brute": [70, 220],
+    "boss": [180, 450]
+  },
+  "required_fields": {
+    "ability": ["id", "kind", "name", "effects"],
+    "item": ["id", "kind", "name", "stats"],
+    "enemy": ["id", "kind", "name", "stats"],
+    "quest": ["id", "kind", "name", "level"]
+  },
+  "duel_baselines": {"attacker_baseline_dps": 8.0, "defender_dps": 8.0, "hp": 100.0, "trials": 200}
+}
