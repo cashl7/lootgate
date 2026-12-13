@@ -24,4 +24,10 @@ jobs:
       - name: CLI smoke (valid pack must pass)
         run: lootgate validate examples/ember-bolt.json
       - name: CLI smoke (broken pack must fail, exit 1)
-        run: lootgate validate examples/vr-abilities.json; test $? -eq 1
+        shell: bash
+        run: |
+          set +e
+          lootgate validate examples/vr-abilities.json
+          ec=$?
+          set -e
+          test "$ec" -eq 1
